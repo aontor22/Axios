@@ -1,0 +1,11 @@
+
+.hero-container{
+    display: flex;
+    width: 300px;
+    margin: 40px;
+}
+
+.ticket-container{
+    background: #000;
+    padding: 15px;
+}
